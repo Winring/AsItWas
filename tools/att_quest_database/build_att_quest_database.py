@@ -21,6 +21,34 @@ import subprocess
 import time
 from pathlib import Path
 
+EXPORT_ENTRY_POINT = "ATT.QuestPatchExportEntry"
+EXPORT_PATH_ENV = "ATT_QUEST_EXPORT_PATH"
+EXPORT_FILES = ("QuestPatchExport.cs", "QuestPatchExport.targets")
+
+
+def export_sources() -> dict[str, Path]:
+    script_dir = Path(__file__).resolve().parent
+    sources = {}
+    for name in EXPORT_FILES:
+        candidates = (
+            script_dir / name,
+            script_dir / "att_quest_database" / name,
+        )
+        found = next((path for path in candidates if path.exists()), None)
+        if not found:
+            raise SystemExit(f"Exporter source file not found: {name}")
+        sources[name] = found
+    return sources
+
+
+def remove_legacy_copy(parser_dir: Path) -> bool:
+    legacy_file = parser_dir / "QuestPatchExport.cs"
+    if legacy_file.exists():
+        legacy_file.unlink()
+        return True
+    return False
+
+
 def parser_paths(att: Path) -> tuple[Path, Path, Path]:
     candidates = (
         att / ".contrib" / "src" / "parser",
@@ -37,42 +65,23 @@ def parser_paths(att: Path) -> tuple[Path, Path, Path]:
     return parser_dir, output, final_db
 
 
-def install_direct_export(parser_dir: Path) -> bool:
-    """Install the small ATT-side exporter and wire it into Program.cs."""
-    changed = False
-    bundle_source = Path(__file__).with_name("QuestPatchExport.cs")
-    if not bundle_source.exists():
-        bundle_source = Path(__file__).parent / "att_quest_database" / "QuestPatchExport.cs"
-    target = parser_dir / "QuestPatchExport.cs"
-    source_text = bundle_source.read_text(encoding="utf-8")
-    if not target.exists() or target.read_text(encoding="utf-8") != source_text:
-        target.write_text(source_text, encoding="utf-8")
-        changed = True
-    project = parser_dir / "Parser.csproj"
-    text = project.read_text(encoding="utf-8-sig")
-    if 'Compile Include="QuestPatchExport.cs"' not in text:
-        text = text.replace('    <Compile Include="Program.cs" />', '    <Compile Include="Program.cs" />\n    <Compile Include="QuestPatchExport.cs" />')
-        project.write_text(text, encoding="utf-8")
-        changed = True
-    program = parser_dir / "Program.cs"
-    source = program.read_text(encoding="utf-8-sig")
-    marker = "                Framework.Export(addonRootFolder, dbRootFolder, outputFolder);"
-    call = "                QuestPatchExport.Export(outputFolder.FullName);\n\n" + marker
-    if "QuestPatchExport.Export(outputFolder.FullName);" not in source:
-        if marker not in source:
-            raise SystemExit(f"ATT parser Program.cs does not contain export marker: {program}")
-        program.write_text(source.replace(marker, call), encoding="utf-8")
-        changed = True
-    return changed
-
-
 def build_parser(parser_dir: Path, no_build: bool, force_build: bool = False) -> Path:
     exe = parser_dir.parent.parent / ".tools" / "Parser.exe"
-    source_changed = install_direct_export(parser_dir)
-    if exe.exists() and not source_changed and not force_build:
+    legacy_removed = remove_legacy_copy(parser_dir)
+    sources = export_sources()
+    targets_file = sources["QuestPatchExport.targets"]
+
+    needs_rebuild = force_build or legacy_removed or not exe.exists()
+    if not needs_rebuild and exe.exists():
+        exe_mtime = exe.stat().st_mtime
+        if any(src.stat().st_mtime > exe_mtime for src in sources.values()):
+            needs_rebuild = True
+
+    if not needs_rebuild:
         return exe
+
     if no_build:
-        raise SystemExit(f"ATT parser executable not found: {exe}")
+        raise SystemExit(f"ATT parser executable not found or out of date: {exe}")
     builder = shutil.which("msbuild") or shutil.which("xbuild")
     if not builder and os.name == "nt":
         roots = {
@@ -92,7 +101,12 @@ def build_parser(parser_dir: Path, no_build: bool, force_build: bool = False) ->
             "ATT Parser.exe is not present and neither msbuild nor xbuild is installed. "
             "Build Parser.csproj with MSBuild (Release|x64), then rerun this script."
         )
-    build_command = [builder, "Parser.csproj"]
+    build_command = [
+        builder,
+        "Parser.csproj",
+        f"/p:StartupObject={EXPORT_ENTRY_POINT}",
+        f"/p:CustomAfterMicrosoftCommonTargets={targets_file.resolve()}",
+    ]
     # A clean ATT checkout has no obj/project.assets.json yet. MSBuild can
     # restore the parser's NuGet packages before building it; xbuild cannot.
     if Path(builder).name.lower() in {"msbuild", "msbuild.exe"}:
@@ -102,6 +116,12 @@ def build_parser(parser_dir: Path, no_build: bool, force_build: bool = False) ->
     if not exe.exists():
         raise SystemExit(f"Build completed but parser executable is missing: {exe}")
     return exe
+
+
+def run_parser(exe: Path, direct_json: Path) -> None:
+    env = os.environ.copy()
+    env[EXPORT_PATH_ENV] = str(direct_json.resolve())
+    subprocess.run([str(exe), "auto"], cwd=exe.parent, env=env, check=True)
 
 
 def patch_label(code: int) -> str:
@@ -137,8 +157,12 @@ def main() -> int:
     parser_dir, _unused, final_db = parser_paths(att)
     direct_json = final_db / "QuestPatches.att.json"
     print("Building/running ATT parser...", flush=True)
-    parser_exe = build_parser(parser_dir, args.no_build, force_build=not direct_json.exists())
-    subprocess.run([str(parser_exe), "auto"], cwd=parser_exe.parent, check=True)
+    direct_json.unlink(missing_ok=True)
+    parser_exe = build_parser(parser_dir, args.no_build)
+    run_parser(parser_exe, direct_json)
+    if not direct_json.exists() and not args.no_build:
+        parser_exe = build_parser(parser_dir, args.no_build, force_build=True)
+        run_parser(parser_exe, direct_json)
     if not direct_json.exists():
         raise SystemExit(f"ATT parser did not produce direct quest export: {direct_json}")
     values = {int(quest_id): sorted(map(int, awps)) for quest_id, awps in json.loads(direct_json.read_text(encoding="utf-8")).items()}

@@ -52325,9 +52325,9 @@
     "source": "ATT"
   },
   "12513": {
-    "latest_awp": 20003,
+    "latest_awp": 20403,
     "all_awp": [
-      20003
+      20403
     ],
     "source": "ATT"
   },
@@ -52339,9 +52339,9 @@
     "source": "ATT"
   },
   "12515": {
-    "latest_awp": 20003,
+    "latest_awp": 20403,
     "all_awp": [
-      20003
+      20403
     ],
     "source": "ATT"
   },
@@ -72330,6 +72330,13 @@
     ],
     "source": "ATT"
   },
+  "25571": {
+    "latest_awp": 30300,
+    "all_awp": [
+      30300
+    ],
+    "source": "ATT"
+  },
   "25574": {
     "latest_awp": 40003,
     "all_awp": [
@@ -73629,6 +73636,13 @@
     "latest_awp": 40003,
     "all_awp": [
       40003
+    ],
+    "source": "ATT"
+  },
+  "25773": {
+    "latest_awp": 30300,
+    "all_awp": [
+      30300
     ],
     "source": "ATT"
   },
@@ -75477,6 +75491,13 @@
     "latest_awp": 40003,
     "all_awp": [
       40003
+    ],
+    "source": "ATT"
+  },
+  "26054": {
+    "latest_awp": 30300,
+    "all_awp": [
+      30300
     ],
     "source": "ATT"
   },
@@ -81633,6 +81654,13 @@
     ],
     "source": "ATT"
   },
+  "26990": {
+    "latest_awp": 30300,
+    "all_awp": [
+      30300
+    ],
+    "source": "ATT"
+  },
   "26991": {
     "latest_awp": 40003,
     "all_awp": [
@@ -82515,6 +82543,13 @@
     ],
     "source": "ATT"
   },
+  "27122": {
+    "latest_awp": 30300,
+    "all_awp": [
+      30300
+    ],
+    "source": "ATT"
+  },
   "27123": {
     "latest_awp": 40001,
     "all_awp": [
@@ -82540,6 +82575,13 @@
     "latest_awp": 40001,
     "all_awp": [
       40001
+    ],
+    "source": "ATT"
+  },
+  "27127": {
+    "latest_awp": 30300,
+    "all_awp": [
+      30300
     ],
     "source": "ATT"
   },
@@ -82603,6 +82645,20 @@
     "latest_awp": 40001,
     "all_awp": [
       40001
+    ],
+    "source": "ATT"
+  },
+  "27137": {
+    "latest_awp": 30300,
+    "all_awp": [
+      30300
+    ],
+    "source": "ATT"
+  },
+  "27138": {
+    "latest_awp": 30300,
+    "all_awp": [
+      30300
     ],
     "source": "ATT"
   },
@@ -83068,10 +83124,24 @@
     ],
     "source": "ATT"
   },
+  "27207": {
+    "latest_awp": 30300,
+    "all_awp": [
+      30300
+    ],
+    "source": "ATT"
+  },
   "27208": {
     "latest_awp": 40003,
     "all_awp": [
       40003
+    ],
+    "source": "ATT"
+  },
+  "27209": {
+    "latest_awp": 30300,
+    "all_awp": [
+      30300
     ],
     "source": "ATT"
   },
@@ -85396,6 +85466,13 @@
     "latest_awp": 40003,
     "all_awp": [
       40003
+    ],
+    "source": "ATT"
+  },
+  "27546": {
+    "latest_awp": 30300,
+    "all_awp": [
+      30300
     ],
     "source": "ATT"
   },
@@ -97233,6 +97310,20 @@
     "latest_awp": 40202,
     "all_awp": [
       40202
+    ],
+    "source": "ATT"
+  },
+  "29382": {
+    "latest_awp": 40200,
+    "all_awp": [
+      40200
+    ],
+    "source": "ATT"
+  },
+  "29383": {
+    "latest_awp": 40200,
+    "all_awp": [
+      40200
     ],
     "source": "ATT"
   },
@@ -189442,13 +189533,11 @@
     "source": "ATT"
   },
   "47191": {
-    "latest_awp": 70305,
+    "latest_awp": 80001,
     "all_awp": [
-      70200,
       70205,
       70300,
-      70302,
-      70305
+      80001
     ],
     "source": "ATT"
   },
@@ -190923,6 +191012,27 @@
     "source": "ATT"
   },
   "47463": {
+    "latest_awp": 70205,
+    "all_awp": [
+      70205
+    ],
+    "source": "ATT"
+  },
+  "47464": {
+    "latest_awp": 70205,
+    "all_awp": [
+      70205
+    ],
+    "source": "ATT"
+  },
+  "47465": {
+    "latest_awp": 70205,
+    "all_awp": [
+      70205
+    ],
+    "source": "ATT"
+  },
+  "47466": {
     "latest_awp": 70205,
     "all_awp": [
       70205
@@ -370005,6 +370115,13 @@
     ],
     "source": "ATT"
   },
+  "85123": {
+    "latest_awp": 110100,
+    "all_awp": [
+      110100
+    ],
+    "source": "ATT"
+  },
   "85124": {
     "latest_awp": 110100,
     "all_awp": [
@@ -370016,6 +370133,13 @@
     "latest_awp": 110105,
     "all_awp": [
       110105
+    ],
+    "source": "ATT"
+  },
+  "85126": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
     ],
     "source": "ATT"
   },
@@ -370087,6 +370211,13 @@
     "latest_awp": 120000,
     "all_awp": [
       120000
+    ],
+    "source": "ATT"
+  },
+  "85137": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
     ],
     "source": "ATT"
   },
@@ -373360,93 +373491,93 @@
     "source": "ATT"
   },
   "85841": {
-    "latest_awp": 110005,
+    "latest_awp": 110205,
     "all_awp": [
-      110005
+      110205
     ],
     "source": "ATT"
   },
   "85842": {
-    "latest_awp": 110005,
+    "latest_awp": 110205,
     "all_awp": [
-      110005
+      110205
     ],
     "source": "ATT"
   },
   "85843": {
-    "latest_awp": 110005,
+    "latest_awp": 110205,
     "all_awp": [
-      110005
+      110205
     ],
     "source": "ATT"
   },
   "85844": {
-    "latest_awp": 110005,
+    "latest_awp": 110205,
     "all_awp": [
-      110005
+      110205
     ],
     "source": "ATT"
   },
   "85845": {
-    "latest_awp": 110005,
+    "latest_awp": 110205,
     "all_awp": [
-      110005
+      110205
     ],
     "source": "ATT"
   },
   "85846": {
-    "latest_awp": 110005,
+    "latest_awp": 110205,
     "all_awp": [
-      110005
+      110205
     ],
     "source": "ATT"
   },
   "85847": {
-    "latest_awp": 110005,
+    "latest_awp": 110205,
     "all_awp": [
-      110005
+      110205
     ],
     "source": "ATT"
   },
   "85848": {
-    "latest_awp": 110005,
+    "latest_awp": 110205,
     "all_awp": [
-      110005
+      110205
     ],
     "source": "ATT"
   },
   "85849": {
-    "latest_awp": 110005,
+    "latest_awp": 110205,
     "all_awp": [
-      110005
+      110205
     ],
     "source": "ATT"
   },
   "85850": {
-    "latest_awp": 110005,
+    "latest_awp": 110205,
     "all_awp": [
-      110005
+      110205
     ],
     "source": "ATT"
   },
   "85851": {
-    "latest_awp": 110005,
+    "latest_awp": 110205,
     "all_awp": [
-      110005
+      110205
     ],
     "source": "ATT"
   },
   "85852": {
-    "latest_awp": 110005,
+    "latest_awp": 110205,
     "all_awp": [
-      110005
+      110205
     ],
     "source": "ATT"
   },
   "85853": {
-    "latest_awp": 110005,
+    "latest_awp": 110205,
     "all_awp": [
-      110005
+      110205
     ],
     "source": "ATT"
   },
@@ -377456,6 +377587,13 @@
     ],
     "source": "ATT"
   },
+  "86729": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
   "86731": {
     "latest_awp": 110007,
     "all_awp": [
@@ -378202,6 +378340,13 @@
     "latest_awp": 110200,
     "all_awp": [
       110200
+    ],
+    "source": "ATT"
+  },
+  "86871": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
     ],
     "source": "ATT"
   },
@@ -389694,6 +389839,13 @@
     ],
     "source": "ATT"
   },
+  "90929": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
   "90930": {
     "latest_awp": 110205,
     "all_awp": [
@@ -393834,6 +393986,13 @@
     ],
     "source": "ATT"
   },
+  "91935": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
   "91937": {
     "latest_awp": 120001,
     "all_awp": [
@@ -394493,16 +394652,17 @@
     "source": "ATT"
   },
   "92095": {
-    "latest_awp": 110205,
+    "latest_awp": 120107,
     "all_awp": [
-      110205
+      110205,
+      120107
     ],
     "source": "ATT"
   },
   "92096": {
-    "latest_awp": 110205,
+    "latest_awp": 120107,
     "all_awp": [
-      110205
+      120107
     ],
     "source": "ATT"
   },
@@ -397203,6 +397363,13 @@
     ],
     "source": "ATT"
   },
+  "92652": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
   "92655": {
     "latest_awp": 110205,
     "all_awp": [
@@ -397277,6 +397444,34 @@
     "latest_awp": 110205,
     "all_awp": [
       110205
+    ],
+    "source": "ATT"
+  },
+  "92673": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "92675": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "92676": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "92677": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
     ],
     "source": "ATT"
   },
@@ -399080,6 +399275,41 @@
     ],
     "source": "ATT"
   },
+  "93190": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "93191": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "93192": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "93193": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "93194": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
   "93198": {
     "latest_awp": 120000,
     "all_awp": [
@@ -399249,9 +399479,9 @@
     "source": "ATT"
   },
   "93322": {
-    "latest_awp": 110207,
+    "latest_awp": 120107,
     "all_awp": [
-      110207
+      120107
     ],
     "source": "ATT"
   },
@@ -399284,9 +399514,9 @@
     "source": "ATT"
   },
   "93327": {
-    "latest_awp": 110207,
+    "latest_awp": 120107,
     "all_awp": [
-      110207
+      120107
     ],
     "source": "ATT"
   },
@@ -399379,6 +399609,13 @@
     "latest_awp": 120100,
     "all_awp": [
       120100
+    ],
+    "source": "ATT"
+  },
+  "93357": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
     ],
     "source": "ATT"
   },
@@ -403793,6 +404030,13 @@
     ],
     "source": "ATT"
   },
+  "95152": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
   "95164": {
     "latest_awp": 120100,
     "all_awp": [
@@ -404017,6 +404261,20 @@
     ],
     "source": "ATT"
   },
+  "95287": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "95289": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
   "95290": {
     "latest_awp": 120005,
     "all_awp": [
@@ -404024,10 +404282,94 @@
     ],
     "source": "ATT"
   },
+  "95291": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "95292": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "95297": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "95298": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "95299": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "95300": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "95301": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "95302": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "95303": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
   "95304": {
     "latest_awp": 120005,
     "all_awp": [
       120005
+    ],
+    "source": "ATT"
+  },
+  "95305": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "95306": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "95307": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
     ],
     "source": "ATT"
   },
@@ -404091,6 +404433,13 @@
     "latest_awp": 120100,
     "all_awp": [
       120100
+    ],
+    "source": "ATT"
+  },
+  "95382": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
     ],
     "source": "ATT"
   },
@@ -404255,6 +404604,27 @@
     ],
     "source": "ATT"
   },
+  "95421": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "95422": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "95423": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
   "95429": {
     "latest_awp": 120100,
     "all_awp": [
@@ -404280,6 +404650,41 @@
     "latest_awp": 120001,
     "all_awp": [
       120001
+    ],
+    "source": "ATT"
+  },
+  "95441": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "95442": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "95443": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "95444": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "95445": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
     ],
     "source": "ATT"
   },
@@ -404329,6 +404734,48 @@
     "latest_awp": 120100,
     "all_awp": [
       120100
+    ],
+    "source": "ATT"
+  },
+  "95461": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "95462": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "95463": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "95464": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "95465": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "95466": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
     ],
     "source": "ATT"
   },
@@ -404511,6 +404958,13 @@
     "latest_awp": 120100,
     "all_awp": [
       120100
+    ],
+    "source": "ATT"
+  },
+  "95567": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
     ],
     "source": "ATT"
   },
@@ -407552,6 +408006,13 @@
     ],
     "source": "ATT"
   },
+  "97456": {
+    "latest_awp": 120105,
+    "all_awp": [
+      120105
+    ],
+    "source": "ATT"
+  },
   "97457": {
     "latest_awp": 120100,
     "all_awp": [
@@ -408406,6 +408867,27 @@
     ],
     "source": "ATT"
   },
+  "98429": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "98432": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "98434": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
   "98449": {
     "latest_awp": 120105,
     "all_awp": [
@@ -408462,6 +408944,48 @@
     ],
     "source": "ATT"
   },
+  "98488": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "98489": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "98490": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "98491": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "98492": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "98493": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
   "98515": {
     "latest_awp": 120100,
     "all_awp": [
@@ -408476,10 +409000,80 @@
     ],
     "source": "ATT"
   },
+  "98559": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "98560": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "98561": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "98562": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
   "98566": {
     "latest_awp": 120105,
     "all_awp": [
       120105
+    ],
+    "source": "ATT"
+  },
+  "98568": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "98569": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "98570": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "98571": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "98572": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "98573": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
     ],
     "source": "ATT"
   },
@@ -408791,10 +409385,17 @@
     ],
     "source": "ATT"
   },
-  "98728": {
-    "latest_awp": 120105,
+  "98727": {
+    "latest_awp": 120107,
     "all_awp": [
-      120105
+      120107
+    ],
+    "source": "ATT"
+  },
+  "98728": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
     ],
     "source": "ATT"
   },
@@ -408819,10 +409420,87 @@
     ],
     "source": "ATT"
   },
+  "98760": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "98761": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "98762": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "98763": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "98764": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "98765": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "98766": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
   "98801": {
     "latest_awp": 120105,
     "all_awp": [
       120105
+    ],
+    "source": "ATT"
+  },
+  "98825": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "98826": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "98828": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "98829": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
     ],
     "source": "ATT"
   },
@@ -408854,6 +409532,13 @@
     ],
     "source": "ATT"
   },
+  "98835": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
   "98836": {
     "latest_awp": 120105,
     "all_awp": [
@@ -408869,6 +409554,13 @@
     "source": "ATT"
   },
   "98951": {
+    "latest_awp": 120105,
+    "all_awp": [
+      120105
+    ],
+    "source": "ATT"
+  },
+  "98959": {
     "latest_awp": 120105,
     "all_awp": [
       120105
@@ -408910,10 +409602,66 @@
     ],
     "source": "ATT"
   },
+  "99109": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "99110": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "99111": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "99112": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "99138": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "99139": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "99140": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
   "99231": {
     "latest_awp": 120105,
     "all_awp": [
       120105
+    ],
+    "source": "ATT"
+  },
+  "99263": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
     ],
     "source": "ATT"
   },
@@ -408928,6 +409676,27 @@
     "latest_awp": 120105,
     "all_awp": [
       120105
+    ],
+    "source": "ATT"
+  },
+  "99508": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "99509": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "ATT"
+  },
+  "99647": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
     ],
     "source": "ATT"
   },
@@ -445067,30 +445836,6 @@
     "source": "wago_fallback",
     "audit_note": "Added because ATT has no effective awp for this ID."
   },
-  "85123": {
-    "latest_awp": 110005,
-    "all_awp": [
-      110005
-    ],
-    "source": "wago_fallback",
-    "audit_note": "Added because ATT has no effective awp for this ID."
-  },
-  "85126": {
-    "latest_awp": 110005,
-    "all_awp": [
-      110005
-    ],
-    "source": "wago_fallback",
-    "audit_note": "Added because ATT has no effective awp for this ID."
-  },
-  "85137": {
-    "latest_awp": 110005,
-    "all_awp": [
-      110005
-    ],
-    "source": "wago_fallback",
-    "audit_note": "Added because ATT has no effective awp for this ID."
-  },
   "85156": {
     "latest_awp": 110007,
     "all_awp": [
@@ -446507,14 +447252,6 @@
     "source": "wago_fallback",
     "audit_note": "Added because ATT has no effective awp for this ID."
   },
-  "86729": {
-    "latest_awp": 110100,
-    "all_awp": [
-      110100
-    ],
-    "source": "wago_fallback",
-    "audit_note": "Added because ATT has no effective awp for this ID."
-  },
   "86793": {
     "latest_awp": 110200,
     "all_awp": [
@@ -446591,14 +447328,6 @@
     "latest_awp": 120000,
     "all_awp": [
       120000
-    ],
-    "source": "wago_fallback",
-    "audit_note": "Added because ATT has no effective awp for this ID."
-  },
-  "86871": {
-    "latest_awp": 110100,
-    "all_awp": [
-      110100
     ],
     "source": "wago_fallback",
     "audit_note": "Added because ATT has no effective awp for this ID."
@@ -456475,6 +457204,14 @@
     "source": "wago_fallback",
     "audit_note": "Added because ATT has no effective awp for this ID."
   },
+  "90785": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
   "90787": {
     "latest_awp": 110205,
     "all_awp": [
@@ -456663,14 +457400,6 @@
     "latest_awp": 120000,
     "all_awp": [
       120000
-    ],
-    "source": "wago_fallback",
-    "audit_note": "Added because ATT has no effective awp for this ID."
-  },
-  "90929": {
-    "latest_awp": 110107,
-    "all_awp": [
-      110107
     ],
     "source": "wago_fallback",
     "audit_note": "Added because ATT has no effective awp for this ID."
@@ -457479,6 +458208,14 @@
     "latest_awp": 110200,
     "all_awp": [
       110200
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "91139": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
     ],
     "source": "wago_fallback",
     "audit_note": "Added because ATT has no effective awp for this ID."
@@ -458443,6 +459180,214 @@
     "source": "wago_fallback",
     "audit_note": "Added because ATT has no effective awp for this ID."
   },
+  "92035": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "92036": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "92037": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "92038": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "92039": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "92040": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "92041": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "92042": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "92043": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "92044": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "92045": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "92046": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "92047": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "92048": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "92049": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "92050": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "92051": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "92052": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "92053": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "92054": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "92055": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "92056": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "92057": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "92058": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "92059": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "92060": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
   "92087": {
     "latest_awp": 120000,
     "all_awp": [
@@ -458567,6 +459512,14 @@
     "latest_awp": 110107,
     "all_awp": [
       110107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "92318": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
     ],
     "source": "wago_fallback",
     "audit_note": "Added because ATT has no effective awp for this ID."
@@ -458763,14 +459716,6 @@
     "source": "wago_fallback",
     "audit_note": "Added because ATT has no effective awp for this ID."
   },
-  "92652": {
-    "latest_awp": 120007,
-    "all_awp": [
-      120007
-    ],
-    "source": "wago_fallback",
-    "audit_note": "Added because ATT has no effective awp for this ID."
-  },
   "92654": {
     "latest_awp": 110207,
     "all_awp": [
@@ -458835,39 +459780,7 @@
     "source": "wago_fallback",
     "audit_note": "Added because ATT has no effective awp for this ID."
   },
-  "92673": {
-    "latest_awp": 120007,
-    "all_awp": [
-      120007
-    ],
-    "source": "wago_fallback",
-    "audit_note": "Added because ATT has no effective awp for this ID."
-  },
   "92674": {
-    "latest_awp": 120007,
-    "all_awp": [
-      120007
-    ],
-    "source": "wago_fallback",
-    "audit_note": "Added because ATT has no effective awp for this ID."
-  },
-  "92675": {
-    "latest_awp": 120007,
-    "all_awp": [
-      120007
-    ],
-    "source": "wago_fallback",
-    "audit_note": "Added because ATT has no effective awp for this ID."
-  },
-  "92676": {
-    "latest_awp": 120007,
-    "all_awp": [
-      120007
-    ],
-    "source": "wago_fallback",
-    "audit_note": "Added because ATT has no effective awp for this ID."
-  },
-  "92677": {
     "latest_awp": 120007,
     "all_awp": [
       120007
@@ -459659,10 +460572,178 @@
     "source": "wago_fallback",
     "audit_note": "Added because ATT has no effective awp for this ID."
   },
+  "93189": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
   "93195": {
     "latest_awp": 110205,
     "all_awp": [
       110205
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "93202": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "93203": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "93204": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "93205": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "93206": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "93207": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "93208": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "93209": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "93210": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "93211": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "93212": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "93213": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "93214": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "93215": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "93216": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "93217": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "93218": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "93219": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "93220": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "93221": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
     ],
     "source": "wago_fallback",
     "audit_note": "Added because ATT has no effective awp for this ID."
@@ -459695,6 +460776,86 @@
     "latest_awp": 110205,
     "all_awp": [
       110205
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "93245": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "93246": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "93247": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "93248": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "93249": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "93250": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "93251": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "93252": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "93253": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "93256": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
     ],
     "source": "wago_fallback",
     "audit_note": "Added because ATT has no effective awp for this ID."
@@ -459799,6 +460960,158 @@
     "latest_awp": 120000,
     "all_awp": [
       120000
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "93342": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "93343": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "93344": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "93345": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "93346": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "93347": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "93348": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "93349": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "93350": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "93351": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "93352": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "93353": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "93354": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "93355": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "93356": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "93358": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "93359": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "93360": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "93361": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
     ],
     "source": "wago_fallback",
     "audit_note": "Added because ATT has no effective awp for this ID."
@@ -460652,9 +461965,9 @@
     "audit_note": "Added because ATT has no effective awp for this ID."
   },
   "93897": {
-    "latest_awp": 120005,
+    "latest_awp": 120107,
     "all_awp": [
-      120005
+      120107
     ],
     "source": "wago_fallback",
     "audit_note": "Added because ATT has no effective awp for this ID."
@@ -460852,9 +462165,9 @@
     "audit_note": "Added because ATT has no effective awp for this ID."
   },
   "93998": {
-    "latest_awp": 120005,
+    "latest_awp": 120107,
     "all_awp": [
-      120005
+      120107
     ],
     "source": "wago_fallback",
     "audit_note": "Added because ATT has no effective awp for this ID."
@@ -462491,14 +463804,6 @@
     "source": "wago_fallback",
     "audit_note": "Added because ATT has no effective awp for this ID."
   },
-  "95152": {
-    "latest_awp": 120005,
-    "all_awp": [
-      120005
-    ],
-    "source": "wago_fallback",
-    "audit_note": "Added because ATT has no effective awp for this ID."
-  },
   "95154": {
     "latest_awp": 120001,
     "all_awp": [
@@ -462831,6 +464136,14 @@
     "latest_awp": 120001,
     "all_awp": [
       120001
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "95467": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
     ],
     "source": "wago_fallback",
     "audit_note": "Added because ATT has no effective awp for this ID."
@@ -464147,6 +465460,14 @@
     "source": "wago_fallback",
     "audit_note": "Added because ATT has no effective awp for this ID."
   },
+  "96378": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
   "96401": {
     "latest_awp": 120100,
     "all_awp": [
@@ -464583,6 +465904,14 @@
     "latest_awp": 120105,
     "all_awp": [
       120105
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "96878": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
     ],
     "source": "wago_fallback",
     "audit_note": "Added because ATT has no effective awp for this ID."
@@ -465135,14 +466464,6 @@
     "latest_awp": 120100,
     "all_awp": [
       120100
-    ],
-    "source": "wago_fallback",
-    "audit_note": "Added because ATT has no effective awp for this ID."
-  },
-  "97456": {
-    "latest_awp": 120105,
-    "all_awp": [
-      120105
     ],
     "source": "wago_fallback",
     "audit_note": "Added because ATT has no effective awp for this ID."
@@ -465923,6 +467244,14 @@
     "source": "wago_fallback",
     "audit_note": "Added because ATT has no effective awp for this ID."
   },
+  "98433": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
   "98456": {
     "latest_awp": 120100,
     "all_awp": [
@@ -465967,6 +467296,14 @@
     "latest_awp": 120100,
     "all_awp": [
       120100
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "98487": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
     ],
     "source": "wago_fallback",
     "audit_note": "Added because ATT has no effective awp for this ID."
@@ -466039,6 +467376,14 @@
     "latest_awp": 120100,
     "all_awp": [
       120100
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "98513": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
     ],
     "source": "wago_fallback",
     "audit_note": "Added because ATT has no effective awp for this ID."
@@ -466203,10 +467548,10 @@
     "source": "wago_fallback",
     "audit_note": "Added because ATT has no effective awp for this ID."
   },
-  "98727": {
-    "latest_awp": 120105,
+  "98684": {
+    "latest_awp": 120107,
     "all_awp": [
-      120105
+      120107
     ],
     "source": "wago_fallback",
     "audit_note": "Added because ATT has no effective awp for this ID."
@@ -466251,15 +467596,15 @@
     "source": "wago_fallback",
     "audit_note": "Added because ATT has no effective awp for this ID."
   },
-  "98842": {
-    "latest_awp": 120105,
+  "98827": {
+    "latest_awp": 120107,
     "all_awp": [
-      120105
+      120107
     ],
     "source": "wago_fallback",
     "audit_note": "Added because ATT has no effective awp for this ID."
   },
-  "98959": {
+  "98842": {
     "latest_awp": 120105,
     "all_awp": [
       120105
@@ -466271,6 +467616,30 @@
     "latest_awp": 120105,
     "all_awp": [
       120105
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "99075": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "99076": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "99113": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
     ],
     "source": "wago_fallback",
     "audit_note": "Added because ATT has no effective awp for this ID."
@@ -466287,6 +467656,14 @@
     "latest_awp": 120105,
     "all_awp": [
       120105
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "99163": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
     ],
     "source": "wago_fallback",
     "audit_note": "Added because ATT has no effective awp for this ID."
@@ -466331,10 +467708,626 @@
     "source": "wago_fallback",
     "audit_note": "Added because ATT has no effective awp for this ID."
   },
+  "99262": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "99343": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "99424": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "99574": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
   "99585": {
     "latest_awp": 120105,
     "all_awp": [
       120105
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "99601": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "99631": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "99644": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "99666": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "99681": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "99697": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "99723": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "99724": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "99726": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "99727": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "99728": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "99729": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "99730": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "99731": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "99737": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "99738": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "99739": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "99740": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "99741": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "99742": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "99743": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "99744": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "99745": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "99746": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "99747": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "99748": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "99749": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "99750": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "99751": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "99752": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "99782": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "99983": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "99984": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "99986": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "99987": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "100049": {
+    "latest_awp": 120105,
+    "all_awp": [
+      120105
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "100050": {
+    "latest_awp": 120105,
+    "all_awp": [
+      120105
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "100051": {
+    "latest_awp": 120105,
+    "all_awp": [
+      120105
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "100052": {
+    "latest_awp": 120105,
+    "all_awp": [
+      120105
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "100053": {
+    "latest_awp": 120105,
+    "all_awp": [
+      120105
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "100054": {
+    "latest_awp": 120105,
+    "all_awp": [
+      120105
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "100055": {
+    "latest_awp": 120105,
+    "all_awp": [
+      120105
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "100056": {
+    "latest_awp": 120105,
+    "all_awp": [
+      120105
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "100057": {
+    "latest_awp": 120105,
+    "all_awp": [
+      120105
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "100058": {
+    "latest_awp": 120105,
+    "all_awp": [
+      120105
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "100134": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "100171": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "100236": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "100327": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "100328": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "100329": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "100330": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "100331": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "100332": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "100333": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "100334": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "100335": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "100336": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "100337": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "100338": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "100339": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "100340": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "100341": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "100342": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "100343": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "100344": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "100345": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "100346": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "100347": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "100348": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "100349": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "100350": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
+    ],
+    "source": "wago_fallback",
+    "audit_note": "Added because ATT has no effective awp for this ID."
+  },
+  "100351": {
+    "latest_awp": 120107,
+    "all_awp": [
+      120107
     ],
     "source": "wago_fallback",
     "audit_note": "Added because ATT has no effective awp for this ID."

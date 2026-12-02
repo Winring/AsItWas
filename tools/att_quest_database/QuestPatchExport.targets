@@ -1,0 +1,5 @@
+<Project>
+  <ItemGroup>
+    <Compile Include="$(MSBuildThisFileDirectory)QuestPatchExport.cs" />
+  </ItemGroup>
+</Project>

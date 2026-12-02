@@ -109,4 +109,5 @@ AsItWasPatches = {
     {patch="12.0.7", code=120007},
     {patch="12.1.0", code=120100},
     {patch="12.1.5", code=120105},
+    {patch="12.1.7", code=120107},
 }
